@@ -11,7 +11,7 @@ spec:
     matchLabels:
       app: nginx
 
-  tempplate:
+  template:
     metadata: 
       labels:
         app: nginx
